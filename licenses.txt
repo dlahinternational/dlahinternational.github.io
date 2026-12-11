@@ -1,0 +1,55 @@
+Photo credits
+=============
+
+Every photograph on this site is used under a free licence. Source and licence
+are listed below, with the file it appears as in the build.
+
+File:    assets/poultry-farm.jpg
+Title:   Hühnerhaltung Freilandhaltung, Hühner im Freien in Baden-Württemberg
+Author:  Kai Kemmann
+Licence: CC BY-SA 4.0
+Source:  https://commons.wikimedia.org/w/index.php?curid=190093853
+
+----------------------------------------------------------------------
+
+File:    assets/tiles/corn.jpg
+Title:   Corn kernels
+Author:  Danielgrad
+Licence: CC BY-SA 3.0
+Source:  https://commons.wikimedia.org/wiki/File:Corn_kernels.jpg
+
+----------------------------------------------------------------------
+
+File:    assets/tiles/soy.jpg
+Title:   Close-Up Of Mature Soybeans
+Author:  rawpixel
+Licence: CC0 1.0
+Source:  https://www.rawpixel.com/image/5966336/close-up-mature-soybeans
+
+----------------------------------------------------------------------
+
+File:    assets/tiles/poultry.jpg
+Title:   Baby chickens in a grower broiler house
+Author:  USDA NRCS Texas
+Licence: Public domain
+Source:  https://commons.wikimedia.org/wiki/File:Baby_chickens_in_a_grower_broiler_house._(24481449624).jpg
+
+----------------------------------------------------------------------
+
+File:    assets/tiles/cattle.jpg
+Title:   Cows Grazing Near Barn on Indiana Farm
+Author:  Carl Young
+Licence: CC BY-SA 4.0
+Source:  https://commons.wikimedia.org/wiki/File:Cows_Grazing_Near_Barn_on_Indiana_Farm.jpg
+
+----------------------------------------------------------------------
+
+File:    assets/tiles/fish.jpg
+Title:   Nile Tilapia
+Author:  Alabama Extension (ACES / David Cline)
+Licence: CC0
+Source:  https://commons.wikimedia.org/wiki/File:Nile_Tilapia.jpg
+
+----------------------------------------------------------------------
+
+Logo, favicons and all page copy belong to Dlah International Trade.
