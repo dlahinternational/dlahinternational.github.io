@@ -84,4 +84,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://dlahinternational.com/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dlahinternational.com/contact/"/>
   </url>
+  <url>
+    <loc>https://dlahinternational.com/guides/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dlahinternational.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dlahinternational.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://dlahinternational.com/guides/feed-types/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dlahinternational.com/guides/feed-types/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dlahinternational.com/guides/feed-types/"/>
+  </url>
+  <url>
+    <loc>https://dlahinternational.com/guides/raw-materials/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dlahinternational.com/guides/raw-materials/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dlahinternational.com/guides/raw-materials/"/>
+  </url>
+  <url>
+    <loc>https://dlahinternational.com/guides/supply-chain/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dlahinternational.com/guides/supply-chain/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dlahinternational.com/guides/supply-chain/"/>
+  </url>
+  <url>
+    <loc>https://dlahinternational.com/guides/faq/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dlahinternational.com/guides/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dlahinternational.com/guides/faq/"/>
+  </url>
 </urlset>
