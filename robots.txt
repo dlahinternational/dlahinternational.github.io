@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.dlahinternational.com/sitemap.xml
+Sitemap: https://dlahinternational.com/sitemap.xml
