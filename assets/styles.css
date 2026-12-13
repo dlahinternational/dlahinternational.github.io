@@ -447,3 +447,34 @@ p { margin: 0 0 14px; }
 }
 .site-head .lang:hover,
 .site-head .lang:focus-visible { color: var(--navy); background: #fff; border-color: #fff; }
+
+/* ---------- Section headings: navy label bars ----------
+   Headings sit on navy, so a long page breaks into labelled blocks instead of
+   reading as one white sheet. Bars are as wide as the words, not full width,
+   which keeps the page from turning into a stack of heavy stripes.
+   Headings already sitting on a coloured panel are left alone. */
+
+.section h2 {
+    display: inline-block;
+    background: var(--navy);
+    color: #fff;
+    padding: 7px 15px 8px;
+    border-radius: 6px;
+    border-inline-start: 4px solid var(--gold);
+    max-width: 100%;
+}
+
+.ph-band h2,
+.band h2,
+.site-foot h2 {
+    display: block;
+    background: none;
+    color: inherit;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+}
+
+@media (max-width: 480px) {
+    .section h2 { padding: 6px 12px 7px; }
+}
