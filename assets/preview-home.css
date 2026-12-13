@@ -1,0 +1,345 @@
+/* Homepage preview v2 — full-bleed hero, value band, round sector tiles, catalogue row.
+   Loaded only by the preview page. The live styles.css is untouched.
+   Palette stays Dlah's: navy #16233f, gold #b8862a, sand #f8f5f1, cream #f7efdd. */
+
+/* ---------- Full-bleed hero ---------- */
+
+.ph-hero {
+    position: relative;
+    background: var(--navy);
+    color: #fff;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.ph-hero .ph-hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.ph-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to left, rgba(22, 35, 63, 0.96) 0%, rgba(22, 35, 63, 0.78) 48%, rgba(22, 35, 63, 0.16) 100%);
+}
+
+.ph-hero .wrap {
+    display: flex;
+    align-items: center;
+    min-height: 460px;
+    padding-top: 44px;
+    padding-bottom: 44px;
+}
+
+.ph-hero-copy { max-width: 640px; }
+
+.ph-hero .ph-eyebrow {
+    display: inline-block;
+    margin: 0 0 14px;
+    padding: 5px 12px;
+    border: 1px solid rgba(184, 134, 42, 0.75);
+    border-radius: 999px;
+    color: var(--gold-soft);
+    background: rgba(184, 134, 42, 0.14);
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.ph-hero h1 {
+    margin: 0 0 14px;
+    font-size: 34px;
+    line-height: 1.18;
+    letter-spacing: -0.01em;
+}
+
+.ph-hero p {
+    margin: 0 0 24px;
+    color: #dbe2ec;
+    font-size: 17px;
+    line-height: 1.65;
+    max-width: 34em;
+}
+
+.ph-hero .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.ph-hero .btn-primary {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #fff;
+}
+
+.ph-hero .btn-primary:hover { background: #a5771f; border-color: #a5771f; }
+
+.ph-hero .btn-ghost {
+    background: transparent;
+    border-color: rgba(255, 255, 255, 0.5);
+    color: #fff;
+}
+
+.ph-hero .btn-ghost:hover { border-color: #fff; }
+
+.ph-hero .ph-credit {
+    position: absolute;
+    bottom: 10px;
+    inset-inline: 20px;
+    margin: 0;
+    padding: 0;
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 11px;
+}
+
+/* ---------- Value band ---------- */
+
+.ph-band {
+    background: var(--gold-soft);
+    border-bottom: 1px solid #ece0c8;
+}
+
+.ph-band .wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 22px;
+    padding-bottom: 22px;
+}
+
+.ph-band h2 { margin: 0; font-size: 19px; }
+.ph-band p { margin: 0; color: #6b5a34; font-size: 15px; }
+
+.ph-band .btn {
+    align-self: flex-start;
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+}
+
+/* ---------- Round sector tiles ---------- */
+
+.ph-rounds {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ph-rounds li { text-align: center; }
+
+.ph-rounds a { text-decoration: none; color: inherit; display: block; }
+
+.ph-round {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--sand);
+    border: 1px solid var(--line);
+}
+
+.ph-round img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.ph-round--text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 10px;
+    text-align: center;
+    line-height: 1.35;
+}
+
+.ph-rounds .ph-round-label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.ph-buyers {
+    margin: 22px 0 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ph-buyers li {
+    background: var(--sand);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 5px 13px;
+    font-size: 14px;
+    color: #39414d;
+}
+
+/* ---------- Catalogue row ---------- */
+
+.ph-row {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 78%;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 2px 0 10px;
+    scrollbar-width: thin;
+    scroll-behavior: smooth;
+    overscroll-behavior-x: contain;
+}
+
+.ph-card {
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-height: 132px;
+    padding: 18px 18px 16px;
+    border-radius: var(--radius);
+    background: var(--navy);
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid var(--navy);
+}
+
+.ph-card:hover { background: var(--navy-2); border-color: var(--navy-2); }
+
+.ph-card h3 { margin: 0; font-size: 17px; line-height: 1.35; }
+
+.ph-card p {
+    margin: 0;
+    color: #c6cfdd;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.ph-card .ph-more {
+    margin-top: auto;
+    padding-top: 8px;
+    color: var(--gold-soft);
+    font-size: 13.5px;
+    font-weight: 700;
+}
+
+.ph-note {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 13.5px;
+}
+
+/* ---------- Desktop ---------- */
+
+@media (min-width: 760px) {
+    .ph-hero .wrap { min-height: 540px; padding-top: 64px; padding-bottom: 64px; }
+    .ph-hero h1 { font-size: 46px; }
+    .ph-hero p { font-size: 18.5px; }
+
+    .ph-band .wrap {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 28px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .ph-band .btn { align-self: auto; flex: 0 0 auto; }
+
+    .ph-rounds { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+
+    .ph-row {
+        grid-auto-columns: calc((100% - 42px) / 4);
+        gap: 14px;
+    }
+
+    .ph-card { min-height: 150px; }
+}
+
+/* ---------- Audience split with mill photo ---------- */
+
+.ph-audience {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    align-items: center;
+}
+
+.ph-audience-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    display: block;
+}
+
+@media (min-width: 760px) {
+    .ph-audience {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        gap: 32px;
+    }
+}
+
+/* Phone: the horizontal overlay leaves the paragraph over bright sky.
+   Darken top-to-bottom instead so body copy keeps contrast. */
+@media (max-width: 759px) {
+    .ph-hero::after {
+        background: linear-gradient(180deg, rgba(22, 35, 63, 0.62) 0%, rgba(22, 35, 63, 0.90) 100%);
+    }
+}
+
+/* ---------- Carousel controls ---------- */
+
+.ph-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.ph-head h2 { margin: 0 0 6px; }
+.ph-head .lede { margin: 0; }
+
+.ph-nav-row { display: flex; gap: 8px; }
+
+.ph-nav {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--navy);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ph-nav:hover:not(:disabled) { background: var(--sand); border-color: var(--gold); }
+.ph-nav:disabled { opacity: 0.35; cursor: default; }
+.ph-nav:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.ph-row:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+    .ph-row { scroll-behavior: auto; }
+}
+
