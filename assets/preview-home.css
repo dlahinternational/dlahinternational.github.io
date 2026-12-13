@@ -343,3 +343,11 @@
     .ph-row { scroll-behavior: auto; }
 }
 
+
+/* Reading size, matching the step up in styles.css */
+.ph-card p { font-size: 15.5px; }
+.ph-note, .ph-credit { font-size: 13.5px; }
+@media (max-width: 759px) {
+    .ph-card p { font-size: 16.5px; }
+    .ph-note, .ph-credit { font-size: 14px; }
+}

@@ -491,3 +491,21 @@ p { margin: 0 0 14px; }
     border-inline-start: 6px solid var(--gold);
     border-radius: 0;
 }
+
+/* ---------- Reading size: one step up, a little more on phones ---------- */
+
+body { font-size: 18px; }
+.hero .lede { font-size: 18px; }
+.nav a { font-size: 15px; }
+.card p, .product p, .bullets li, .contact-list { font-size: 15.5px; }
+.facts dt, .facts dd { font-size: 16px; }
+.band p { font-size: 16px; }
+p, li { line-height: 1.75; }
+
+@media (max-width: 759px) {
+    body { font-size: 19px; }
+    .hero .lede { font-size: 18.5px; }
+    p, li { line-height: 1.8; }
+    .card p, .product p, .bullets li { font-size: 16px; }
+    .facts dt, .facts dd { font-size: 16.5px; }
+}
