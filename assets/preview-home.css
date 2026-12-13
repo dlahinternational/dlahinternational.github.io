@@ -197,6 +197,8 @@
     scroll-snap-type: x mandatory;
     padding: 2px 0 10px;
     scrollbar-width: thin;
+    scroll-behavior: smooth;
+    overscroll-behavior-x: contain;
 }
 
 .ph-card {
@@ -259,9 +261,7 @@
     .ph-rounds { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
 
     .ph-row {
-        grid-auto-flow: row;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        overflow: visible;
+        grid-auto-columns: calc((100% - 42px) / 4);
         gap: 14px;
     }
 
@@ -300,4 +300,45 @@
     .ph-hero::after {
         background: linear-gradient(180deg, rgba(22, 35, 63, 0.62) 0%, rgba(22, 35, 63, 0.90) 100%);
     }
+}
+
+/* ---------- Carousel controls ---------- */
+
+.ph-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.ph-head h2 { margin: 0 0 6px; }
+.ph-head .lede { margin: 0; }
+
+.ph-nav-row { display: flex; gap: 8px; }
+
+.ph-nav {
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--navy);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ph-nav:hover:not(:disabled) { background: var(--sand); border-color: var(--gold); }
+.ph-nav:disabled { opacity: 0.35; cursor: default; }
+.ph-nav:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.ph-row:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+    .ph-row { scroll-behavior: auto; }
 }
