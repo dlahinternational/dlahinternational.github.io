@@ -424,11 +424,14 @@ p { margin: 0 0 14px; }
 
 /* ---------- Navigation row: navy band, full width ---------- */
 
+/* The navy band is a full-width element of its own. It used to be drawn with a
+   viewport-width shadow, which collapses in some in-app browsers. */
+.head-band {
+    background: var(--navy);
+}
 .site-head .head-nav {
     background: var(--navy);
     border-top: 0;
-    box-shadow: 0 0 0 100vmax var(--navy);
-    clip-path: inset(0 -100vmax);
 }
 
 .site-head .nav a { color: rgba(255, 255, 255, 0.84); }
