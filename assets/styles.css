@@ -509,3 +509,22 @@ p, li { line-height: 1.75; }
     .card p, .product p, .bullets li { font-size: 16px; }
     .facts dt, .facts dd { font-size: 16.5px; }
 }
+
+/* ---------- Footer: navy base, light text, gold accents ---------- */
+
+.site-foot {
+    background: var(--navy);
+    border-top: 0;
+    color: #cfd6e2;
+}
+.site-foot a { color: #e8eaf0; text-decoration: none; }
+.site-foot a:hover { color: #fff; text-decoration: underline; }
+.site-foot .brand-name { color: #fff; }
+.site-foot .brand-desc { color: #d9a441; }
+.site-foot .foot-addr { color: #b9c2d4; }
+.foot-legal {
+    color: #aab4c8;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+.foot-legal a { color: #d9a441; }
+.foot-logo { background: #fff; border-color: rgba(255, 255, 255, 0.25); }
