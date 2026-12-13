@@ -539,3 +539,51 @@ p, li { line-height: 1.75; }
     .site-head .nav a { font-size: 13.5px; }
     .site-head .lang { font-size: 12.5px; padding: 0 8px; min-height: 32px; }
 }
+
+/* ---------- Vision, mission and values ---------- */
+
+.vm-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 6px;
+}
+@media (min-width: 760px) {
+    .vm-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+}
+.vm {
+    border-radius: var(--radius);
+    padding: 22px 20px;
+    border: 1px solid var(--line);
+}
+.vm h3 { margin: 0 0 10px; font-size: 19px; }
+.vm p { margin: 0; line-height: 1.75; }
+.vm--navy { background: var(--navy); border-color: var(--navy); }
+.vm--navy h3 { color: #d9a441; }
+.vm--navy p { color: #dfe4ee; }
+.vm--sand { background: var(--gold-soft); border-color: #ece0c8; }
+.vm--sand h3 { color: var(--navy); }
+.vm--sand p { color: #3c4553; }
+
+.values {
+    list-style: none;
+    padding: 0;
+    margin: 6px 0 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+@media (min-width: 760px) {
+    .values { grid-template-columns: 1fr 1fr; gap: 18px; }
+}
+.values li {
+    border-top: 3px solid var(--gold);
+    background: var(--sand);
+    border-radius: 0 0 10px 10px;
+    padding: 16px 18px 18px;
+}
+.values h3 { margin: 0 0 6px; font-size: 17px; color: var(--navy); }
+.values p { margin: 0; font-size: 15.5px; color: #3c4553; line-height: 1.7; }
+@media (max-width: 759px) {
+    .values p { font-size: 16px; }
+}
