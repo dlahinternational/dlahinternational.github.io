@@ -478,3 +478,16 @@ p { margin: 0 0 14px; }
 @media (max-width: 480px) {
     .section h2 { padding: 6px 12px 7px; }
 }
+
+/* Guides are the reference layer: same headings, but the accent carries them
+   instead of the navy fill, so a guide reads lighter than a product page and
+   the two colours take turns between the two kinds of page. Gold is a rule
+   here, never a fill behind text. */
+.section--rule h2 {
+    background: none;
+    color: var(--navy);
+    padding: 0 0 0 0;
+    padding-inline-start: 13px;
+    border-inline-start: 6px solid var(--gold);
+    border-radius: 0;
+}
