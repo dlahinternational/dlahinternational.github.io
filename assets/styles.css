@@ -379,3 +379,36 @@ p { margin: 0 0 14px; }
     .head-top { flex-wrap: wrap; row-gap: 2px; }
     .head-phone { flex-basis: 100%; padding-inline-start: 48px; }
 }
+
+/* ---------- Company mark: readable at phone width, on every page ---------- */
+
+.site-head .brand-logo {
+    width: 64px;
+    height: 64px;
+}
+
+.site-head .brand { gap: 12px; align-items: center; }
+.site-head .brand-name { font-size: 15px; line-height: 1.2; }
+.site-head .brand-desc { font-size: 11.5px; }
+.site-head .head-phone { font-size: 12px; }
+
+.foot-logo {
+    width: 64px;
+    height: 64px;
+    padding: 4px;
+    box-sizing: border-box;
+    border-radius: 50%;
+    background: #fff;
+    border: 1px solid var(--line);
+    display: block;
+    margin-bottom: 10px;
+}
+
+@media (min-width: 760px) {
+    .site-head .brand-logo { width: 92px; height: 92px; }
+    .site-head .brand { gap: 16px; }
+    .site-head .brand-name { font-size: 26px; }
+    .site-head .brand-desc { font-size: 13px; }
+    .site-head .head-phone { font-size: 15px; }
+    .foot-logo { width: 80px; height: 80px; padding: 5px; }
+}
