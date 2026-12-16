@@ -587,3 +587,9 @@ p, li { line-height: 1.75; }
 @media (max-width: 759px) {
     .values p { font-size: 16px; }
 }
+
+/* footer map link */
+.foot-map { margin: 6px 0 0; font-size: 14px; }
+.foot-map a { color: var(--gold); text-decoration: none; }
+.foot-map a:hover { text-decoration: underline; }
+.site-foot .foot-map a { color: var(--gold); }

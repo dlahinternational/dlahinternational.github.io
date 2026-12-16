@@ -1,7 +1,7 @@
 # دله انترناشيونال تريد (Dlah International Trade)
 
-> شركة مصرية للاستيراد والتصدير وتجارة خامات الأعلاف وإضافاتها، تأسست في ديسمبر 2022، ومقرها النزهة بالقاهرة. تشتري من المستوردين في السوق المصري وتورّد لمصانع الأعلاف والمركزات والموزعين والمزارع التي تصنع علفها بنفسها، ومسجّلة في سجل المصدرين ولديها بطاقة تصدير، فتستطيع التوريد للتصدير.
-> Egyptian import and export company for feed raw materials and feed additives, based in Cairo, Egypt. Buys from Egyptian importers and supplies feed mills, concentrate plants, distributors and farms; registered in the Egyptian exporters register.
+> شركة مصرية للاستيراد والتصدير وتجارة خامات الأعلاف وإضافاتها، تأسست في ديسمبر 2022، ومقرها النزهة بالقاهرة. تورّد خامات الأعلاف وإضافاتها لمصانع الأعلاف والمركزات والموزعين والمزارع التي تصنع علفها بنفسها، ومسجّلة في سجل المصدرين ولديها بطاقة تصدير، فتستطيع التوريد للتصدير.
+> Egyptian import and export company for feed raw materials and feed additives, based in Cairo, Egypt. Supplies feed mills, concentrate plants, distributors and farms; registered in the Egyptian exporters register with an export card.
 
 ## بيانات الشركة
 
@@ -12,13 +12,14 @@
 - البطاقة الضريبية: 708946836
 - مسجّلون في نظام الدفعات المقدمة
 - سجل المصدرين: مسجّلون (بطاقة التصدير)
-- المقر: 20 شارع محمد رفعت، النزهة، القاهرة، مصر
+- المقر: 20 شارع المؤرخ محمد رفعت، النزهة، القاهرة، مصر
 - فرع: مدينتي، جروب 61، مبنى 41
 - تليفون وواتساب: +201029299901
 - مبيعات: +201270770444
 - خدمة عملاء: +201270770333
 - إيميل: sales@dlahinternational.com
 - الموقع: https://dlahinternational.com
+- النسخة العربية: https://dlahinternational.com/ar/
 
 ## المنتجات
 
@@ -32,16 +33,12 @@
 ## صفحات مفيدة
 
 - [الفرق بين الخامات والمركزات والإضافات](https://dlahinternational.com/guides/feed-types/): دور كل واحد في تركيبة العليقة.
-- [الخامات الأساسية في الأعلاف](https://dlahinternational.com/guides/raw-materials/): الذرة الصفراء، كسب الصويا، كسب عباد الشمس، مسحوق البروتين، واللي بيتقاس عند استلام الشحنة.
-- [سلسلة توريد الأعلاف في مصر](https://dlahinternational.com/guides/supply-chain/): مين بيستورد، ومين بيوزّع، ومين بيشتري إيه.
+- [الخامات الأساسية في الأعلاف](https://dlahinternational.com/guides/raw-materials/): الذرة الصفراء، كسب الصويا، كسب عباد الشمس، مسحوق البروتين، وما يُقاس عند استلام الشحنة.
+- [سلسلة توريد الأعلاف في مصر](https://dlahinternational.com/guides/supply-chain/): مَن يستورد، ومَن يوزّع، ومَن يشتري ماذا.
 - [أسئلة بيطلبها المشتري](https://dlahinternational.com/guides/faq/): أسئلة متكررة وإجاباتها.
 - [المنتجات](https://dlahinternational.com/products/): كل المنتجات مقسّمة مجموعتين.
 - [عن الشركة](https://dlahinternational.com/about/): بيانات الشركة والعناوين.
 - [تواصل معنا](https://dlahinternational.com/contact/): أرقام التليفون والإيميل.
-
-## ملاحظة عن الاستيراد والتصدير
-
-الشركة لا تستورد مباشرة؛ تشتري من المستوردين في السوق المصري وتعيد التوريد. وهي مسجّلة في سجل المصدرين، ويمكنها التوريد للتصدير، مع مراعاة ضوابط التصدير السارية على كل منتج.
 
 ## ملاحظة عن المواصفات
 
