@@ -417,10 +417,9 @@ p { margin: 0 0 14px; }
     .foot-logo { width: 80px; height: 80px; padding: 5px; }
 }
 
-/* Phone header: the mark and the name share the row, the number moves out.
-   The phone is already in the closing band, the footer and the contact page. */
+/* Phone header: the mark, the name and the call button share the row. The
+   button drops to its own full-width row only on the narrowest screens. */
 @media (max-width: 759px) {
-    .site-head .head-phone { display: none; }
     .site-head .brand-name { font-size: 16px; letter-spacing: -0.01em; }
     .site-head .brand-text { min-width: 0; }
     .site-head .head-top { justify-content: flex-start; }
