@@ -69,11 +69,15 @@ p { margin: 0 0 14px; }
 }
 .brand-desc { font-size: 11.5px; color: var(--gold); font-weight: 600; }
 
+/* Call button: the primary action, navy with white text, one tap to dial. */
 .head-phone {
-    flex: none; font-size: 12px; font-weight: 700; text-decoration: none;
-    color: var(--ink); white-space: nowrap; direction: ltr; unicode-bidi: isolate;
+    flex: none; display: inline-flex; align-items: center; justify-content: center;
+    min-height: 42px; padding: 0 16px; border-radius: 10px;
+    background: var(--navy); color: #fff;
+    font-size: 13.5px; font-weight: 700; letter-spacing: 0.3px; text-decoration: none;
+    white-space: nowrap; direction: ltr; unicode-bidi: isolate;
 }
-.head-phone:hover { color: var(--gold); }
+.head-phone:hover, .head-phone:focus-visible { background: var(--navy-2); color: #fff; }
 
 .head-nav {
     display: flex; align-items: center; justify-content: space-between;
@@ -376,8 +380,8 @@ p { margin: 0 0 14px; }
 .foot-legal a { white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; }
 
 @media (max-width: 379px) {
-    .head-top { flex-wrap: wrap; row-gap: 2px; }
-    .head-phone { flex-basis: 100%; padding-inline-start: 48px; }
+    .head-top { flex-wrap: wrap; row-gap: 6px; }
+    .head-phone { flex: 1 1 100%; padding-inline-start: 0; }
 }
 
 /* ---------- Company mark: readable at phone width, on every page ---------- */
@@ -390,7 +394,7 @@ p { margin: 0 0 14px; }
 .site-head .brand { gap: 12px; align-items: center; }
 .site-head .brand-name { font-size: 15px; line-height: 1.2; }
 .site-head .brand-desc { font-size: 11.5px; }
-.site-head .head-phone { font-size: 12px; }
+.site-head .head-phone { font-size: 13.5px; }
 
 .foot-logo {
     width: 64px;
@@ -538,6 +542,9 @@ p, li { line-height: 1.75; }
     .site-head .nav { gap: 9px; }
     .site-head .nav a { font-size: 13.5px; }
     .site-head .lang { font-size: 12.5px; padding: 0 8px; min-height: 32px; }
+    .head-top { gap: 8px; }
+    .site-head .brand-name { font-size: 13.5px; }
+    .head-phone { min-height: 38px; padding: 0 10px; font-size: 12px; letter-spacing: 0.2px; }
 }
 
 /* ---------- Vision, mission and values ---------- */
