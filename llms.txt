@@ -38,6 +38,7 @@ Dlah International Trade (Arabic: دله انترناشيونال تريد, also
 - Enzymes, إنزيمات: enzyme blends and phytase
 - Energy sources, مصادر طاقة
 - Vitamins, فيتامينات: A, D, E, K, B1, B2, B3, B5, B6, biotin, folic acid, B12
+- Macro minerals, معادن كبرى: calcium carbonate (كربونات الكالسيوم), magnesium oxide (أكسيد المغنيسيوم)
 - Minerals and trace minerals, معادن ومعادن نادرة: manganese, iron, zinc, copper
 - Other products, منتجات أخرى: sodium bicarbonate (بيكربونات الصوديوم), potassium carbonate (كربونات البوتاسيوم)
 
@@ -83,7 +84,7 @@ Prices are not published. Specifications are not published either: composition v
 ### المنتجات
 
 - خامات الأعلاف: ذرة صفراء، كسب صويا، كسب عباد الشمس، مسحوق دواجن، ولب بنجر السكر.
-- إضافات الأعلاف: أحماض أمينية (ميثيونين، ليسين، كولين كلورايد، ثريونين، تريبتوفان، أرجينين)، فوسفات (MCP و DCP)، إنزيمات وفيتيز، مصادر طاقة، فيتامينات، معادن ومعادن نادرة، بيكربونات الصوديوم، كربونات البوتاسيوم.
+- إضافات الأعلاف: أحماض أمينية (ميثيونين، ليسين، كولين كلورايد، ثريونين، تريبتوفان، أرجينين)، فوسفات (MCP و DCP)، إنزيمات وفيتيز، مصادر طاقة، فيتامينات، معادن كبرى (كربونات الكالسيوم وأكسيد المغنيسيوم)، معادن ومعادن نادرة، بيكربونات الصوديوم، كربونات البوتاسيوم.
 
 ### صفحات عربية
 
