@@ -28,7 +28,8 @@ Dlah International Trade (Arabic: دله انترناشيونال تريد, also
 - Yellow corn, ذرة صفراء: the main energy source in poultry and livestock feed
 - Soybean meal, كسب صويا: the main vegetable protein source in feed formulations
 - Sunflower meal, كسب عباد الشمس: a protein meal used alongside other protein sources
-- Protein concentrate, مسحوق بروتين مركز: covers the protein requirement in a formulation
+- Poultry meal, مسحوق الدواجن: an animal protein source used in feed formulations
+- Sugar beet pulp, لب بنجر السكر: a fibre source from sugar beet, used in ruminant feed
 
 ### Feed additives, إضافات الأعلاف
 
@@ -81,7 +82,7 @@ Prices are not published. Specifications are not published either: composition v
 
 ### المنتجات
 
-- خامات الأعلاف: ذرة صفراء، كسب صويا، كسب عباد الشمس، مسحوق بروتين مركّز.
+- خامات الأعلاف: ذرة صفراء، كسب صويا، كسب عباد الشمس، مسحوق دواجن، ولب بنجر السكر.
 - إضافات الأعلاف: أحماض أمينية (ميثيونين، ليسين، كولين كلورايد، ثريونين، تريبتوفان، أرجينين)، فوسفات (MCP و DCP)، إنزيمات وفيتيز، مصادر طاقة، فيتامينات، معادن ومعادن نادرة، بيكربونات الصوديوم، كربونات البوتاسيوم.
 
 ### صفحات عربية
