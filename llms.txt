@@ -55,6 +55,11 @@ Prices are not published. Specifications are not published either: composition v
 - [Home](https://dlahinternational.com/)
 - [Products](https://dlahinternational.com/en/products/): all products in two groups
 - [Feed raw materials](https://dlahinternational.com/en/products/raw-materials/)
+- [Yellow corn](https://dlahinternational.com/en/products/raw-materials/yellow-corn/)
+- [Soybean meal](https://dlahinternational.com/en/products/raw-materials/soybean-meal/)
+- [Sunflower meal](https://dlahinternational.com/en/products/raw-materials/sunflower-meal/)
+- [Poultry meal](https://dlahinternational.com/en/products/raw-materials/poultry-meal/)
+- [Sugar beet pulp](https://dlahinternational.com/en/products/raw-materials/sugar-beet-pulp/)
 - [Feed additives](https://dlahinternational.com/en/products/additives/)
 - [Feed phosphates: MCP and DCP](https://dlahinternational.com/en/products/additives/phosphates/)
 - [Feed vitamins](https://dlahinternational.com/en/products/additives/vitamins/)
@@ -94,6 +99,11 @@ Prices are not published. Specifications are not published either: composition v
 ### صفحات عربية
 
 - [المنتجات](https://dlahinternational.com/products/)
+- [ذرة صفراء](https://dlahinternational.com/products/raw-materials/yellow-corn/)
+- [كسب صويا](https://dlahinternational.com/products/raw-materials/soybean-meal/)
+- [كسب عباد الشمس](https://dlahinternational.com/products/raw-materials/sunflower-meal/)
+- [مسحوق الدواجن](https://dlahinternational.com/products/raw-materials/poultry-meal/)
+- [لب بنجر السكر](https://dlahinternational.com/products/raw-materials/sugar-beet-pulp/)
 - [الفوسفات](https://dlahinternational.com/products/additives/phosphates/)
 - [الفيتامينات](https://dlahinternational.com/products/additives/vitamins/)
 - [المعادن](https://dlahinternational.com/products/additives/minerals/)
