@@ -599,3 +599,9 @@ p, li { line-height: 1.75; }
 .foot-map a { color: var(--gold); text-decoration: none; }
 .foot-map a:hover { text-decoration: underline; }
 .site-foot .foot-map a { color: var(--gold); }
+
+/* Arabic header nav: five items need a hair less width on small phones */
+@media (max-width: 480px) {
+    html[lang="ar"] .site-head .nav { gap: 7px; }
+    html[lang="ar"] .site-head .nav a { font-size: 13px; }
+}
