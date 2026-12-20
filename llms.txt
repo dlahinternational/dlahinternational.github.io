@@ -68,6 +68,7 @@ Prices are not published. Specifications are not published either: composition v
 - [Feed enzymes](https://dlahinternational.com/en/products/additives/enzymes/)
 - [About the company](https://dlahinternational.com/en/about/)
 - [Contact](https://dlahinternational.com/en/contact/)
+- [Weekly market note](https://dlahinternational.com/en/market/): a short weekly note on what is moving in feed raw materials and additives, and why
 - [Guides](https://dlahinternational.com/en/guides/)
   - [Raw materials, concentrates and additives](https://dlahinternational.com/en/guides/feed-types/)
   - [The main raw materials in feed](https://dlahinternational.com/en/guides/raw-materials/)
@@ -111,6 +112,7 @@ Prices are not published. Specifications are not published either: composition v
 - [الإنزيمات](https://dlahinternational.com/products/additives/enzymes/)
 - [عن الشركة](https://dlahinternational.com/about/)
 - [تواصل معنا](https://dlahinternational.com/contact/)
+- [ملاحظة السوق الأسبوعية](https://dlahinternational.com/market/): ملاحظة قصيرة كل أسبوع عمّا يتحرك في خامات الأعلاف وإضافاتها ولماذا
 - [الفرق بين الخامات والمركزات والإضافات](https://dlahinternational.com/guides/feed-types/)
 - [الخامات الأساسية في الأعلاف](https://dlahinternational.com/guides/raw-materials/)
 - [سلسلة توريد الأعلاف في مصر](https://dlahinternational.com/guides/supply-chain/)
